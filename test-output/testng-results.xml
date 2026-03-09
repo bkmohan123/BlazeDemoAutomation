@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T18:14:37 IST" name="Default suite" finished-at="2026-03-09T18:15:49 IST" duration-ms="72018">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T18:14:37 IST" name="Default test" finished-at="2026-03-09T18:15:49 IST" duration-ms="72018">
+      <class name="tests.FlightBookingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:39 IST" name="setup" finished-at="2026-03-09T18:14:45 IST" duration-ms="6007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="bookFlight(java.lang.String,java.lang.String)[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:45 IST" name="bookFlight" data-provider="flightData" finished-at="2026-03-09T18:14:48 IST" duration-ms="3019" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Boston]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[London]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:48 IST" name="tearDown" finished-at="2026-03-09T18:14:48 IST" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:48 IST" name="setup" finished-at="2026-03-09T18:14:52 IST" duration-ms="3899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="bookFlight(java.lang.String,java.lang.String)[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:52 IST" name="bookFlight" data-provider="flightData" finished-at="2026-03-09T18:14:55 IST" duration-ms="2798" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Philadelphia]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Berlin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:55 IST" name="tearDown" finished-at="2026-03-09T18:14:56 IST" duration-ms="805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:56 IST" name="setup" finished-at="2026-03-09T18:14:59 IST" duration-ms="3237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="bookFlight(java.lang.String,java.lang.String)[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:14:59 IST" name="bookFlight" data-provider="flightData" finished-at="2026-03-09T18:15:03 IST" duration-ms="4153" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paris]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:03 IST" name="tearDown" finished-at="2026-03-09T18:15:04 IST" duration-ms="809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:04 IST" name="setup" finished-at="2026-03-09T18:15:08 IST" duration-ms="3621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="bookFlight(java.lang.String,java.lang.String)[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:08 IST" name="bookFlight" data-provider="flightData" finished-at="2026-03-09T18:15:12 IST" duration-ms="3824" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[San Diego]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:12 IST" name="tearDown" finished-at="2026-03-09T18:15:12 IST" duration-ms="847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:12 IST" name="setup" finished-at="2026-03-09T18:15:16 IST" duration-ms="3392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBookingConfirmation()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:16 IST" name="verifyBookingConfirmation" finished-at="2026-03-09T18:15:19 IST" duration-ms="2965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookingConfirmation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:19 IST" name="tearDown" finished-at="2026-03-09T18:15:20 IST" duration-ms="738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:20 IST" name="setup" finished-at="2026-03-09T18:15:23 IST" duration-ms="2986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBookingForm()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:23 IST" name="verifyBookingForm" finished-at="2026-03-09T18:15:26 IST" duration-ms="3913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookingForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:26 IST" name="tearDown" finished-at="2026-03-09T18:15:27 IST" duration-ms="835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:27 IST" name="setup" finished-at="2026-03-09T18:15:31 IST" duration-ms="3445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCitySelection()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:31 IST" name="verifyCitySelection" finished-at="2026-03-09T18:15:32 IST" duration-ms="1651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCitySelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:32 IST" name="tearDown" finished-at="2026-03-09T18:15:33 IST" duration-ms="835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:33 IST" name="setup" finished-at="2026-03-09T18:15:37 IST" duration-ms="3792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFlightSelection()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:37 IST" name="verifyFlightSelection" finished-at="2026-03-09T18:15:38 IST" duration-ms="1253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFlightSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:38 IST" name="tearDown" finished-at="2026-03-09T18:15:39 IST" duration-ms="776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:39 IST" name="setup" finished-at="2026-03-09T18:15:43 IST" duration-ms="3646" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFlightsList()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:43 IST" name="verifyFlightsList" finished-at="2026-03-09T18:15:44 IST" duration-ms="1138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFlightsList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:44 IST" name="tearDown" finished-at="2026-03-09T18:15:45 IST" duration-ms="736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:45 IST" name="setup" finished-at="2026-03-09T18:15:49 IST" duration-ms="4041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyHomePage()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:49 IST" name="verifyHomePage" finished-at="2026-03-09T18:15:49 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlightBookingTest@411f53a0]" started-at="2026-03-09T18:15:49 IST" name="tearDown" finished-at="2026-03-09T18:15:49 IST" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FlightBookingTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
